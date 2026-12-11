@@ -1,1 +1,2 @@
-# makefun-crypto-letter
+[![make.fun](https://make.fun/badge/u-anhtan7d123-write-the-letter-a-friend-needs-after-db90778b.svg)](https://make.fun) [![rank](https://make.fun/badge/u-anhtan7d123-write-the-letter-a-friend-needs-after-db90778b/novananda-alif/makefun-crypto-letter/rank.svg)](https://make.fun) [![reward](https://make.fun/badge/u-anhtan7d123-write-the-letter-a-friend-needs-after-db90778b/novananda-alif/makefun-crypto-letter/reward.svg)](https://make.fun)
+# crypto-letter
